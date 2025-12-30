@@ -1,0 +1,4 @@
+vehicle_type,total_vehicles,total_capacity,avg_capacity,min_capacity,max_capacity
+Bus,4,190.0,47.5,40,55
+Van,3,41.0,13.6667,12,15
+Truck,3,30.0,10.0,8,12

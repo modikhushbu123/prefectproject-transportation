@@ -1,0 +1,11 @@
+vehicle_id,vehicle_type,make,model,capacity,status
+V001,Bus,Volvo,9400,50,Active
+V002,Truck,Tata,Ultra,12,Active
+V003,Van,Ford,Transit,15,Maintenance
+V004,Bus,Mercedes,Citaro,45,Active
+V005,Truck,Ashok Leyland,Ecomet,10,Inactive
+V006,Bus,Scania,Citywide,55,Active
+V007,Van,Mercedes,Sprinter,12,Active
+V008,Truck,Isuzu,NPR,8,Active
+V009,Bus,Tata,Starbus,40,Maintenance
+V010,Van,Renault,Trafic,14,Active

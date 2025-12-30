@@ -1,0 +1,11 @@
+maintenance_id,vehicle_id,maintenance_date,maintenance_type,cost_usd,status
+M001,V003,1/2/2025,Engine Repair,1200,Completed
+M002,V005,1/3/2025,Tire Replacement,600,Completed
+M003,V009,1/4/2025,Brake Service,450,In Progress
+M004,V001,1/5/2025,Oil Change,150,Completed
+M005,V004,1/6/2025,Battery Replacement,300,Completed
+M006,V006,1/7/2025,Transmission Check,800,Completed
+M007,V008,1/8/2025,Oil Change,140,Completed
+M008,V002,1/9/2025,Wheel Alignment,200,Completed
+M009,V007,1/10/2025,AC Repair,350,In Progress
+M010,V010,1/11/2025,General Inspection,100,Completed

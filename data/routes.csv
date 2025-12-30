@@ -1,0 +1,11 @@
+route_id,source_city,destination_city,distance_km,estimated_time_hr,status
+R001,New York,Boston,305,5.5,Active
+R002,Los Angeles,San Diego,195,3.5,Active
+R003,Chicago,Detroit,450,6.5,Active
+R004,Houston,Dallas,385,6,Active
+R005,San Jose,San Francisco,80,1.5,Inactive
+R006,Phoenix,Tucson,185,3,Active
+R007,Seattle,Portland,280,4.5,Active
+R008,Miami,Orlando,380,5.5,Maintenance
+R009,Denver,Boulder,50,1,Active
+R010,Atlanta,Savannah,400,6,Active

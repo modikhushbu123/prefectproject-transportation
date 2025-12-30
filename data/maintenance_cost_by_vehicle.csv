@@ -1,0 +1,11 @@
+vehicle_id,make,model,total_maintenance_cost
+V003,Ford,Transit,1200.0
+V006,Scania,Citywide,800.0
+V005,Ashok Leyland,Ecomet,600.0
+V009,Tata,Starbus,450.0
+V007,Mercedes,Sprinter,350.0
+V004,Mercedes,Citaro,300.0
+V002,Tata,Ultra,200.0
+V001,Volvo,9400,150.0
+V008,Isuzu,NPR,140.0
+V010,Renault,Trafic,100.0

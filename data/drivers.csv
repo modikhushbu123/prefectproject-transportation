@@ -1,0 +1,11 @@
+driver_id,first_name,last_name,license_type,phone,status
+D001,Rahul,Sharma,Heavy,5551234567,Active
+D002,Anita,Patel,Light,5552345678,Active
+D003,John,Smith,Heavy,5553456789,Inactive
+D004,Priya,Mehta,Heavy,5554567890,Active
+D005,David,Lee,Light,5555678901,Active
+D006,Sneha,Kapoor,Heavy,5556789012,Maintenance
+D007,Michael,Brown,Light,5557890123,Active
+D008,Amit,Verma,Heavy,5558901234,Active
+D009,Sara,Wilson,Light,5559012345,Inactive
+D010,Rohan,Desai,Heavy,5550123456,Active
